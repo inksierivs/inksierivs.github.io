@@ -256,5 +256,54 @@ export const ProjectIllustration: React.FC<ProjectIllustrationProps> = ({ type }
           <rect x="212" y="126" width="56" height="24" rx="8" fill="var(--cat-body)" />
         </svg>
       );
+
+    case 'chicos':
+      return (
+        <svg viewBox="0 0 320 200" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          {/* POS Register Terminal Frame */}
+          <rect x="22" y="20" width="166" height="160" rx="14" fill="var(--surface)" stroke="var(--border-strong)" strokeWidth="1.2" />
+          {/* Chico's Green Header Bar */}
+          <path d="M22 34C22 26.268 28.268 20 36 20H174C181.732 20 188 26.268 188 34V44H22V34Z" fill="#007A12" />
+          <rect x="34" y="29" width="44" height="6" rx="3" fill="#ffffff" opacity="0.92" />
+          <circle cx="172" cy="32" r="3" fill="#86efac" />
+          {/* Menu Tiles Grid */}
+          <rect x="34" y="56" width="66" height="36" rx="8" fill="var(--bg-subtle)" stroke="#007A12" strokeWidth="1.1" />
+          <rect x="42" y="65" width="38" height="5" rx="2.5" fill="var(--ink)" />
+          <rect x="42" y="76" width="24" height="4" rx="2" fill="#007A12" />
+          <rect x="108" y="56" width="68" height="36" rx="8" fill="var(--bg-subtle)" stroke="var(--border-strong)" strokeWidth="1" />
+          <rect x="116" y="65" width="42" height="5" rx="2.5" fill="var(--ink)" />
+          <rect x="116" y="76" width="26" height="4" rx="2" fill="var(--cat-eye)" />
+          <rect x="34" y="100" width="66" height="36" rx="8" fill="var(--bg-subtle)" stroke="var(--border-strong)" strokeWidth="1" />
+          <rect x="42" y="109" width="40" height="5" rx="2.5" fill="var(--ink)" />
+          <rect x="42" y="120" width="22" height="4" rx="2" fill="var(--ink-muted)" opacity="0.6" />
+          <rect x="108" y="100" width="68" height="36" rx="8" fill="var(--bg-subtle)" stroke="var(--border-strong)" strokeWidth="1" />
+          <rect x="116" y="109" width="36" height="5" rx="2.5" fill="var(--ink)" />
+          <rect x="116" y="120" width="28" height="4" rx="2" fill="var(--ink-muted)" opacity="0.6" />
+          {/* Charge CTA */}
+          <rect x="34" y="146" width="142" height="22" rx="7" fill="#007A12" />
+          <text x="72" y="161" fill="#ffffff" fontFamily="var(--font-mono)" fontSize="10" fontWeight="700">CHARGE ₱295</text>
+
+          {/* Live Sync Dashed Connector */}
+          <line x1="188" y1="86" x2="204" y2="86" stroke="#007A12" strokeWidth="1.8" strokeDasharray="3 3" />
+
+          {/* Kitchen Display (KDS) Ticket Card */}
+          <rect x="204" y="28" width="94" height="144" rx="12" fill="var(--surface)" stroke="var(--border-strong)" strokeWidth="1.2" />
+          <path d="M204 40C204 33.373 209.373 28 216 28H286C292.627 28 298 33.373 298 40V52H204V40Z" fill="var(--cat-body)" />
+          <text x="216" y="44" fill="#ffffff" fontFamily="var(--font-mono)" fontSize="10" fontWeight="700">CH-001</text>
+          <circle cx="284" cy="40" r="3" fill="var(--cat-eye)" />
+          {/* Ticket Lines */}
+          <rect x="216" y="64" width="66" height="5" rx="2.5" fill="var(--ink)" />
+          <rect x="216" y="75" width="48" height="12" rx="4" fill="#dc2626" opacity="0.18" />
+          <rect x="222" y="79" width="36" height="4" rx="2" fill="#dc2626" />
+          <rect x="216" y="94" width="56" height="12" rx="4" fill="#007A12" opacity="0.18" />
+          <rect x="222" y="98" width="44" height="4" rx="2" fill="#007A12" />
+          {/* Tiny Kuro Cat Stamp on KDS */}
+          <circle cx="251" cy="144" r="10" fill="var(--cat-body)" />
+          <path d="M244 137L243 129L250 134Z" fill="var(--cat-body)" />
+          <path d="M252 134L258 129L258 137Z" fill="var(--cat-body)" />
+          <circle cx="248" cy="143" r="1.5" fill="var(--cat-eye)" />
+          <circle cx="254" cy="143" r="1.5" fill="var(--cat-eye)" />
+        </svg>
+      );
   }
 };

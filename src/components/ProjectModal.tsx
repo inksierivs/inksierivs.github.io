@@ -1,5 +1,5 @@
 import React, { useEffect } from 'react';
-import { X, ArrowUpRight, Github, Globe } from 'lucide-react';
+import { X, ArrowUpRight, Github, Globe, Lock } from 'lucide-react';
 import { ProjectItem } from '../data/portfolio';
 import { ProjectIllustration } from './ProjectIllustration';
 
@@ -119,17 +119,24 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose }) 
                     View on Web
                     <ArrowUpRight size={15} />
                   </a>
-                  <a
-                    href={project.repoUrl}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="btn-secondary"
-                  >
-                    <Github size={15} />
-                    GitHub
-                  </a>
+                  {project.repoUrl ? (
+                    <a
+                      href={project.repoUrl}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="btn-secondary"
+                    >
+                      <Github size={15} />
+                      GitHub
+                    </a>
+                  ) : (
+                    <span className="btn-secondary" style={{ cursor: 'default', opacity: 0.78 }}>
+                      <Lock size={14} />
+                      Private Repo
+                    </span>
+                  )}
                 </>
-              ) : (
+              ) : project.repoUrl ? (
                 <a
                   href={project.repoUrl}
                   target="_blank"
@@ -140,7 +147,7 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose }) 
                   View on GitHub
                   <ArrowUpRight size={15} />
                 </a>
-              )}
+              ) : null}
             </div>
           </div>
         </div>

@@ -12,10 +12,11 @@ export interface ProjectItem {
   highlights: string[];
   tags: string[];
   metric: string;
-  repoUrl: string;
+  repoUrl?: string;
   liveUrl?: string;
   illustration:
     | 'tala'
+    | 'chicos'
     | 'gcscan'
     | 'gcwya'
     | 'temptrack'
@@ -64,8 +65,29 @@ export const PROJECTS: ProjectItem[] = [
     illustration: 'tala',
   },
   {
-    id: 'gc-scan',
+    id: 'chicos-pos',
     index: '02',
+    title: "CHICO'S POS & Kitchen Display",
+    category: 'Web Systems',
+    year: '2026',
+    role: 'Full-Stack Developer & UI Designer',
+    summary:
+      "Cloud-synced restaurant Point of Sale and real-time Kitchen Display System (KDS) built for CHICO'S with smart combo flavor/dip modifiers, 80mm thermal receipts, and calendar Z-reading.",
+    story:
+      'Engineered with React, TypeScript, Tailwind CSS, and Supabase (PostgreSQL, Auth, RLS, Realtime, and Edge Functions) to keep counter registers and kitchen tablets synchronized live with granular role-based module permissions.',
+    highlights: [
+      'Smart combo modifier engine enforcing flavor & dip rules, Philippine SC/PWD VAT-exempt discounts, and Cash/GCash/Maya/Split checkout',
+      'Real-time Kitchen Display System (KDS) splitting kitchen prep actions from counter serving with live timers and 86’d controls',
+      'Owner-managed staff accounts with customizable module access, calendar date-range sales reports, and Postgres-enforced RBAC',
+    ],
+    tags: ['React', 'TypeScript', 'Supabase', 'Realtime KDS'],
+    metric: 'Cloud POS + KDS',
+    liveUrl: 'https://chicos-pos-phi.vercel.app',
+    illustration: 'chicos',
+  },
+  {
+    id: 'gc-scan',
+    index: '03',
     title: 'GC Scan — Smart Exam Checker',
     category: 'Web Systems',
     year: '2026',
@@ -87,7 +109,7 @@ export const PROJECTS: ProjectItem[] = [
   },
   {
     id: 'gc-wya',
-    index: '03',
+    index: '04',
     title: 'GC WYA — Attendance Tracking',
     category: 'Web Systems',
     year: '2025',
@@ -109,7 +131,7 @@ export const PROJECTS: ProjectItem[] = [
   },
   {
     id: 'temptrack',
-    index: '04',
+    index: '05',
     title: 'TEMPTRACK — IoT Monitoring Station',
     category: 'Systems',
     year: '2026',
@@ -131,7 +153,7 @@ export const PROJECTS: ProjectItem[] = [
   },
   {
     id: 'cookbot',
-    index: '05',
+    index: '06',
     title: 'CookBot — AI Recipe Generator',
     category: 'AI & Web',
     year: '2025',
@@ -152,7 +174,7 @@ export const PROJECTS: ProjectItem[] = [
   },
   {
     id: 'coursetrackr',
-    index: '06',
+    index: '07',
     title: 'CourseTrackr',
     category: 'Web Systems',
     year: '2025',
@@ -173,7 +195,7 @@ export const PROJECTS: ProjectItem[] = [
   },
   {
     id: 'greenguardian',
-    index: '07',
+    index: '08',
     title: 'GreenGuardian',
     category: 'Web Systems',
     year: '2025',
@@ -194,7 +216,7 @@ export const PROJECTS: ProjectItem[] = [
   },
   {
     id: 'office-supply-inventory',
-    index: '08',
+    index: '09',
     title: 'Office Supply Inventory System',
     category: 'Systems',
     year: '2024',
