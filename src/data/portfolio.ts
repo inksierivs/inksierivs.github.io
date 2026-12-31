@@ -28,7 +28,7 @@ export interface ProjectItem {
 export const PROFILE = {
   fullName: 'Lianne Dale Espiritu Tamaño',
   shortName: 'Lianne Dale Tamaño',
-  brandMark: 'lianne.',
+  brandMark: 'inks.',
   location: 'Olongapo City, PH',
   email: 'tamanoliannedale@gmail.com',
   phone: '0912 531 3526',
