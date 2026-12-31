@@ -33,6 +33,7 @@ export const PROFILE = {
   email: 'tamanoliannedale@gmail.com',
   phone: '0912 531 3526',
   phoneHref: '+639125313526',
+  githubUrl: 'https://github.com/inksierivs',
   cvUrl: './Lianne-Dale-Tamano-CV.pdf',
   school: 'Gordon College · BSIT',
   gwa: '1.3 GWA · Dean’s List',

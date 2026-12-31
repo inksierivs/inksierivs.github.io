@@ -6,6 +6,7 @@ import {
   Check,
   Copy,
   FileText,
+  Github,
   Mail,
   Moon,
   Phone,
@@ -439,6 +440,14 @@ export const App: React.FC = () => {
                   </button>
 
                   <div className="social-row">
+                    <a
+                      href={PROFILE.githubUrl}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="social-link"
+                    >
+                      <Github size={13} /> GitHub <ArrowUpRight size={13} />
+                    </a>
                     <a href={`mailto:${PROFILE.email}`} className="social-link">
                       <Mail size={13} /> Email directly
                     </a>
